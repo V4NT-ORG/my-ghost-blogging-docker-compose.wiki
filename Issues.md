@@ -1,3 +1,5 @@
 - [Dropped Postgres Support](https://ghost.org/changelog/dropping-support-for-postgresql)
 - Very slow, even on a power server and if restarted it doesn't save your preferences/settings for some reason.
-- Can't control much, even though you self-host. I say self-host your own writefreely and use writefreely app on iOS/Android
+- Can't control much, even though you self-host. I say self-host your own write freely and use write freely app on iOS/Android
+- Uses JavaScript
+- Has a lot of vulnerabilities.
